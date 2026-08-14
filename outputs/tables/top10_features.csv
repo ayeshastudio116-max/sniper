@@ -1,0 +1,11 @@
+rank,feature,importance,tree_gain,direction,feature_group,interpretation
+1,name_previous_uses_global,0.091672,,positive,historical_metadata,How often the name was used across all tokens before
+2,name_word_count,0.028095,,positive,historical_metadata,Number of words in the token name
+3,deploy_tx_index,0.027444,,negative,deployment_transaction,Index of the deployment transaction in its block
+4,deployer_days_active,0.022864,,positive,deployer_history,Days between the deployer's first and current launch
+5,deploy_hour,0.020522,,positive,temporal,Hour of day of the deployment
+6,deployer_first_deploy_age_s,0.014736,,positive,deployer_history,Age of the deployer wallet at deployment
+7,name_length,0.013789,,positive,historical_metadata,Length of the token name
+8,deploy_dayofweek,0.012273,,positive,temporal,Day of week of the deployment
+9,ticker_previous_uses_same_deployer,0.0111,,negative,historical_metadata,How often this deployer reused the ticker before
+10,deployer_time_since_previous_deploy_s,0.010413,,positive,deployer_history,Time since the deployer's prior launch

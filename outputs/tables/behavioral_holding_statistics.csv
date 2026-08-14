@@ -1,0 +1,2 @@
+tokens_with_any_sell,tokens_never_sold,hold_seconds_mean,hold_seconds_median,hold_seconds_std,hold_seconds_final_sell_mean,hold_seconds_final_sell_median,sells_per_token_mean,sells_per_token_median,single_sell_full_exit,multi_sell_partial_exit,partial_exit_frequency,burn_detected,burn_note
+155,152,1051.5548387096774,1073.0,579.9926571628287,1051.5548387096774,1073.0,1.0,1.0,155,0,0.0,False,no burn column present (None)

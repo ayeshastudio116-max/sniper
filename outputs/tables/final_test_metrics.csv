@@ -1,0 +1,2 @@
+precision,recall,f1,pr_auc,threshold,predicted_positives,actual_positives,n
+0.5555555555555556,0.8536585365853658,0.6730769230769231,0.5904672585418886,0.4275,63,41,75

@@ -1,0 +1,2 @@
+tokens_bought,buy_transactions,sell_transactions,entry_size_mean,entry_size_median,entry_size_std,entry_size_q25,entry_size_q75,entry_size_min,entry_size_max,entry_size_column,entry_size_note
+307,307,155,0.7881309446254072,0.8036,0.4154208553332834,0.4284,1.1532499999999999,0.0551,1.4934,amount,amount column used for entry size; in the fixture buys report SOL spent

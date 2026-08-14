@@ -1,0 +1,2 @@
+frozen_config,model,operating_threshold,hold_hours,n_test_tokens,n_bot_bought_test,n_selected,test_precision,test_recall,test_f1,test_jaccard,n_trades,total_net_pnl,avg_roi,hit_rate,max_drawdown,win_loss_ratio,run_utc
+FINAL_CONFIG.yaml v1.0.0,logistic,0.4275,12.0,75,41,63,0.5555555555555556,0.8536585365853658,0.673076923076923,0.5072463768115942,63,1487.912882065571,1.4879128820655714,0.5396825396825397,-34.57598202959116,6.8949482963094,2026-08-14T16:40:10.556573+00:00

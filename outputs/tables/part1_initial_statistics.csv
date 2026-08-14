@@ -1,0 +1,19 @@
+statistic,value
+bot_transactions_total,462
+bot_buy_transactions,307
+bot_sell_transactions_inferred,155
+unique_tokens_bought,307
+earliest_bot_activity,2025-06-01 00:40:04+00:00
+latest_bot_activity,2025-06-29 21:32:30+00:00
+entry_size_mean,0.788131
+entry_size_median,0.8036
+entry_size_std,0.415421
+entry_size_q25,0.4284
+entry_size_q75,1.15325
+zero_block_share,0.4919
+zero_block_entries,151
+next_slot_entries,60
+later_entries,96
+slot_latency_mean,1.7687
+slot_latency_median,1.0
+slot_latency_max,12

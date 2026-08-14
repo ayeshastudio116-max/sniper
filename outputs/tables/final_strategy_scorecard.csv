@@ -1,0 +1,2 @@
+validation_pr_auc,validation_f1,validation_precision,validation_recall,test_f1,test_precision,test_recall,test_jaccard,test_n_trades,test_total_net_pnl,test_hit_rate,test_max_drawdown,calibration_brier_validation,candidates_tested,candidates_adopted,feature_count,leakage_audit,frozen_config,test_run_number,official_test_sha256
+0.7315,0.785,0.7119,0.875,0.6731,0.5556,0.8537,0.5072,63,1487.91,0.5397,-34.58,0.2415,8,NONE,47,PASS,FINAL_CONFIG.yaml v1.0.0,1,613881b2f83417b8

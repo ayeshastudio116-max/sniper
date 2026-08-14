@@ -1,0 +1,6 @@
+rank,model,precision,recall,f1,pr_auc,threshold,predicted_positives,params
+1,logistic,0.7119,0.875,0.785,0.7315,0.4275,59,{'C': 10.0}
+2,gradient_boosting,0.64,1.0,0.7805,0.7015,0.0,75,"{'max_leaf_nodes': 15, 'min_samples_leaf': 100}"
+3,forest,0.64,1.0,0.7805,0.6917,0.0,75,"{'max_depth': None, 'min_samples_leaf': 50}"
+4,tree,0.64,1.0,0.7805,0.6779,0.0,75,"{'max_depth': 5, 'min_samples_leaf': 50}"
+5,extratrees,0.6575,1.0,0.7934,0.6724,0.4975,73,"{'max_depth': None, 'min_samples_leaf': 50}"

@@ -1,0 +1,4 @@
+scenario,slot_delay,available_entries,unavailable_entries,execution_assumption,notes
+0-slot delay,0,151,156,entry priced at the deployment-hour candle (hourly resolution; no per-trade price exists in fixture data),competitor bought 307 of 500 tokens; 49.2% same-slot; slot_diff<=this delay = 151 buys.
+1-slot delay,1,211,96,entry priced at the deployment-hour candle (hourly resolution; no per-trade price exists in fixture data),competitor bought 307 of 500 tokens; 49.2% same-slot; slot_diff<=this delay = 211 buys.
+2-slot delay,2,248,59,entry priced at the deployment-hour candle (hourly resolution; no per-trade price exists in fixture data),competitor bought 307 of 500 tokens; 49.2% same-slot; slot_diff<=this delay = 248 buys.
